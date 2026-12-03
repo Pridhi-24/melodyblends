@@ -1,0 +1,14 @@
+site_name: MelodyBlend
+site_description: A social music discovery and playlist blending platform (UCS503 Software Engineering, TIET Patiala)
+repo_url: https://github.com/<your-username>/melodyblend
+theme:
+  name: readthedocs
+nav:
+  - Home: index.md
+  - Requirements (SRS): srs/index.md
+  - Implementation vs SRS: implementation-status.md
+  - Project Proposal: proposal.md
+  - Reports:
+      - Prototype stage: reports/prototype-stage.md
+      - Final: reports/final.md
+  - Journals: journals.md

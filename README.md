@@ -30,7 +30,7 @@ make install   # or: cd code && npm ci
 make dev       # or: cd code && npm run dev
 ```
 
-Open http://localhost:5173. No account or API keys are needed: the app currently runs in **local mock mode**, storing data in the browser (see [`docs/implementation-status.md`](docs/implementation-status.md)).
+Open [http://localhost:5173.](https://melodyblend.vercel.app/discover) No account or API keys are needed: the app currently runs in **local mock mode**, storing data in the browser (see [`docs/implementation-status.md`](docs/implementation-status.md)).
 
 Other commands: `make build`, `make lint`, `make docs-serve`.
 

@@ -4,7 +4,7 @@ A social music discovery and playlist-blending web app. Build a taste profile, g
 
 Course project for **UCS503 – Software Engineering**, Thapar Institute of Engineering and Technology, Patiala (submitted to Dr. Anushka, October 2026).
 
-**Team:** Prashant Narayan Verma (1024160140) · Hazel Latka (1024160105) · Pridhi Thareja (1024160136) · Pranav Chauhan (1024160113)
+**Team:**  Hazel Latka (1024160105) · Pranav Chauhan (1024160113) · Pridhi Thareja (1024160136)  . Prashant Narayan Verma (1024160140)
 
 ![MelodyBlend](assets/hero.png)
 
